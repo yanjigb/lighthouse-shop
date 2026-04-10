@@ -19,7 +19,7 @@
     "@types/react-tabs": "^2.3.4",
     "@types/react-transition-group": "^4.4.4",
     "animate.css": "^4.1.1",
-    "axios": "^0.26.0",
+    "axios": "^1.15.0",
     "debounce": "^1.2.1",
     "formik": "^2.2.9",
     "mongodb": "^4.4.0",
